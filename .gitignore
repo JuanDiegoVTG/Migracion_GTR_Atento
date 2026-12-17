@@ -1,0 +1,14 @@
+# Entorno virtual y caché de Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Datos sensibles, exportaciones HTML y reportes locales
+data/raw/
+data/outputs/
+data/*.db
+*.sqlite3
+
+# Configuración de entorno local
+.env
+
