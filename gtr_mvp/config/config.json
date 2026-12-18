@@ -1,0 +1,16 @@
+{
+  "tmo": {
+    "umbral_advertencia_pct": 0.0
+  },
+  "tardanzas": {
+    "tolerancia_minutos": 0,
+    "estado_primera_disponibilidad": "WaitForNextCall"
+  },
+  "validacion": {
+    "antiguedad_maxima_minutos": 0,
+    "columnas_requeridas_html": [
+      "COLUMNA_1",
+      "COLUMNA_2"
+    ]
+  }
+}

@@ -12,3 +12,8 @@ data/*.db
 # Configuración de entorno local
 .env
 
+
+# Datos del MVP
+gtr_mvp/data/raw/
+gtr_mvp/data/outputs/
+gtr_mvp/data/*.db
